@@ -3,4 +3,4 @@ param(
     [int]$Port = 11211
 )
 
-Invoke-Expression "Test-NetConnection -ComputerName $Server -Port $Port"
+Test-NetConnection -ComputerName $Server -Port $Port
